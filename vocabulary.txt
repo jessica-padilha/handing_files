@@ -1,0 +1,15 @@
+------- vocabulary -----
+
+* load balancer is going to be: LB sera
+* behind the scenes: bastidores
+* overall: geral
+* lets go on head: vamos em frente
+* nowadays: atualmente
+* and so on: e assim por diante
+* over time: ao longo do tempo
+* autorenew: renovacao automatica
+* speed up: acelerar
+* backbone: espinha dorsal
+* deploy: implantar
+* therefore: portanto, por isso
+* the same way: da mesma forma
